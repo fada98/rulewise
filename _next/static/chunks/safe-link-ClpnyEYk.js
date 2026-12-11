@@ -1,0 +1,1 @@
+import{i as e}from"./framework-D85M_KxF.js";var t=e(),n=`/rulewise`;function r(e){return!e.startsWith(`/`)||e.startsWith(`//`)||e===n||e.startsWith(`${n}/`)?e:`${n}${e}`}function i({href:e,children:n,...i}){return(0,t.jsx)(`a`,{href:r(e),...i,children:n})}export{i as t};

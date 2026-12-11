@@ -1,0 +1,1 @@
+import{i as e}from"./framework-D85M_KxF.js";var t=e();function n({status:e}){return(0,t.jsxs)(`span`,{className:`status status-${e.toLowerCase()}`,children:[(0,t.jsx)(`i`,{}),e]})}export{n as t};
